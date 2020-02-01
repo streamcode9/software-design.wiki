@@ -12,5 +12,4 @@
 * Erlang, LISP, Elixir
 * WebSockets, MQTT, TCP, UDP
 * ASN.1
-* XML/HTML/JS/CSS
 * rust
