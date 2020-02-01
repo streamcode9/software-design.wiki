@@ -2,8 +2,6 @@
 * https://thoughtbot.com/blog/using-redux-with-react-hooks
 * https://blog.bitsrc.io/using-react-redux-hooks-97654aff01e4
 
-* https://github.com/groupoid/principia
-* little prover
 * https://thoughtbot.com/blog/using-redux-with-react-hooks
 * https://blog.bitsrc.io/using-react-redux-hooks-97654aff01e4
 * ISO-42010, ISO-19510, TOGAF
