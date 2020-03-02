@@ -1,3 +1,4 @@
+* rust
 * haskell
 * ts node
 ----
