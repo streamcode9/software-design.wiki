@@ -1,3 +1,4 @@
+* erlang
 * rust
 * haskell
 * ts node
