@@ -13,4 +13,4 @@
 * c#
 * html js css scss
 * sql
-* react redux router styledcomponents npm cra testing-library eslint
+* react redux router npm cra testing-library eslint
