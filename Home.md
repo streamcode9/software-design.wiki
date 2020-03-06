@@ -3,6 +3,8 @@
 * haskell
 * ts node
 ----
+* https://www.thoughtworks.com/radar
+----
 * heroku cloud-flare
 * azure
 ----
