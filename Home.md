@@ -1,4 +1,4 @@
-* erlang rust k
+* rust
 * heroku cloud-flare zeit-co
 ----
 * haskell
