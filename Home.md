@@ -1,8 +1,6 @@
 * haskell
 * ts node
 ----
-* https://www.thoughtworks.com/radar
-----
 * azure
 * win wt tc np++ chrome
 * git vs re# ncrunch code-compare
