@@ -2,7 +2,7 @@
 * ts node
 ----
 * azure
-* win wt tc np++ chrome
+* win wt tc np++ chrome fiddler
 * git vs re# ncrunch code-compare
 * c#
 * html js css
