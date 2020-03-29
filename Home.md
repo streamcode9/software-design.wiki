@@ -7,6 +7,9 @@
 * win wt tc np++ chrome fiddler
 * git vs re# ncrunch code-compare
 * c#
+  * asp
+  * ef
+  * identity srv
 * html js css
 * sql
 * react
