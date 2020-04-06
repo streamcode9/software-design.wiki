@@ -5,3 +5,7 @@ function MyComponent(props) {
   return <div style={props.style}/>
 }
 ```
+* html js css
+* npm
+* testing-library
+* eslint
