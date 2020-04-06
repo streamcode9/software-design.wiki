@@ -1,0 +1,8 @@
+* search
+* blob
+* cosmos
+* func
+* key vault
+* sql
+* app service
+* app insights
