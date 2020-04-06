@@ -1,12 +1,3 @@
-* azure
-  * search
-  * blob
-  * cosmos
-  * func
-  * key vault
-  * sql
-  * app service
-  * app insights
 * win wt tc np++ chrome fiddler
 * git vs re# ncrunch code-compare
 * html js css
