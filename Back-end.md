@@ -8,3 +8,5 @@
   * scecFlow
 * sql
 * https://microsoft.github.io/coyote/
+* 
+http://cs241.cs.illinois.edu/coursebook/index.html
