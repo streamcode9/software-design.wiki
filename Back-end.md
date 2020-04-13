@@ -3,10 +3,8 @@
   * ef
   * identity srv
   * serilog
-  * moq fakeItEasy xunit nunit
+  * moq xunit scecFlow
   * automapper fluentValidation fluentAssertion
-  * scecFlow
-  * aka
 * sql
 * http://cs241.cs.illinois.edu/coursebook/index.html
 * n2o.dev
