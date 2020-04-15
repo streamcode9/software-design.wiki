@@ -11,4 +11,3 @@
 * akka
   * https://www.youtube.com/watch?v=wRxO5ky7S8g
   * https://bartoszsypytkowski.com/dont-ask-tell-2/
-* https://martinfowler.com/articles/class-too-large.html
