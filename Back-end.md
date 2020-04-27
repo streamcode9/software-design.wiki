@@ -12,3 +12,4 @@
   * https://www.youtube.com/watch?v=wRxO5ky7S8g
   * https://bartoszsypytkowski.com/dont-ask-tell-2/
   * http://www.lighterra.com/papers/exceptionsharmful/
+  * persistent actors
