@@ -13,3 +13,4 @@
   * https://bartoszsypytkowski.com/dont-ask-tell-2/
   * http://www.lighterra.com/papers/exceptionsharmful/
   * persistent actors
+  * https://vagifabilov.wordpress.com/
