@@ -7,3 +7,4 @@
 * app service
 * app insights
 * event grid
+* service bus
