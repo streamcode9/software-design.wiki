@@ -6,3 +6,4 @@
 * sql
 * app service
 * app insights
+* event grid
