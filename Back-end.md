@@ -1,9 +1,9 @@
 * c#
-  * asp
-  * ef
-  * identity srv
-  * serilog
-  * moq xunit scecFlow
-  * automapper fluentValidation fluentAssertion
+* asp
+* ef
+* identity srv
+* serilog
+* moq xunit scecFlow
+* automapper fluentValidation fluentAssertion
 * sql
 * akka
