@@ -5,3 +5,5 @@
   * micro services
 * node architecture
   * clean architecture
+* os internals
+* algorithms
