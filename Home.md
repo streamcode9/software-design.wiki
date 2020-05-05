@@ -7,4 +7,4 @@
 * node architecture
   * clean architecture
 * os internals
-* algorithms
+* algorithms & data structure
