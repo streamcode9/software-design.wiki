@@ -8,3 +8,4 @@
   * clean architecture
 * os internals
 * algorithms & data structure
+* https://github.com/tlbootcamp/tlroadmap
