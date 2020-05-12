@@ -1,4 +1,3 @@
-* n2o.dev
 * system architecture
   * micro services
   * distributed systems 
