@@ -8,3 +8,4 @@ function MyComponent(props) {
 * npm
 * testing-library
 * eslint
+* ramda
