@@ -1,3 +1,4 @@
+* https://digest.metadevelopment.io/
 * system architecture
   * micro services
   * distributed systems 
