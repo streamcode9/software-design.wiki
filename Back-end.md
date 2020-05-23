@@ -9,3 +9,4 @@
 * akka
 * rust
 * haskell
+* nodejs
