@@ -5,6 +5,7 @@ function MyComponent(props) {
 }
 ```
 * html js css
+* typescript
 * npm
 * testing-library
 * eslint
