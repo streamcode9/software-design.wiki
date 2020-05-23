@@ -10,3 +10,4 @@ function MyComponent(props) {
 * testing-library
 * eslint
 * ramda
+* https://levelup.gitconnected.com/typesafe-frontend-development-89c7600f2759
