@@ -7,3 +7,5 @@
 * automapper fluentValidation fluentAssertion
 * sql
 * akka
+* rust
+* haskell
