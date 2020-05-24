@@ -1,3 +1,4 @@
+* https://www.youtube.com/playlist?list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5
 * https://media.ccc.de/v/35c3-9670-safe_and_secure_drivers_in_high-level_languages
 * https://ridero.ru/books/sistemnoe_myshlenie/
 * https://arxiv.org/pdf/1803.05316.pdf
