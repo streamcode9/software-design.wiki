@@ -1,3 +1,4 @@
+* https://twitter.com/YuriyBogomolov/status/1115202088080953346
 * https://digest.metadevelopment.io/
   * https://github.com/ddd-crew/ddd-starter-modelling-process
   * https://github.com/gcanti
