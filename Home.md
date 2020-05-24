@@ -1,3 +1,4 @@
+* https://ridero.ru/books/sistemnoe_myshlenie/
 * https://arxiv.org/pdf/1803.05316.pdf
 * https://github.com/thma/LtuPatternFactory
 * https://www.youtube.com/watch?v=AmgkSdhK4K8
