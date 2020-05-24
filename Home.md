@@ -1,11 +1,3 @@
-* https://github.com/thma/LtuPatternFactory
-* https://www.youtube.com/watch?v=AmgkSdhK4K8
-* https://www.youtube.com/watch?v=yjmKMhJOJos
-* https://twitter.com/MSFTResearch/status/1128511321295736833
-* https://www.microsoft.com/design/fluent/#/
-* https://link.medium.com/Q9dl2hP7gW
-* https://dev.to/ybogomolov/monadicmonday-compilation-april-pjo
-* https://twitter.com/YuriyBogomolov/status/1115202088080953346
 * https://digest.metadevelopment.io/
   * https://github.com/ddd-crew/ddd-starter-modelling-process
   * https://github.com/donnemartin/system-design-primer
