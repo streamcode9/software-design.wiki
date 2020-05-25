@@ -1,6 +1,7 @@
 * https://digest.metadevelopment.io/
   * https://github.com/ddd-crew/ddd-starter-modelling-process
   * https://github.com/donnemartin/system-design-primer
+  * https://github.com/StephenCleary/Docs/blob/master/libraries/README.md
 * system architecture
   * micro services
   * distributed systems 
