@@ -1,3 +1,7 @@
+
+* https://medium.com/@maiavictor/about-induction-on-the-calculus-of-constructions-581fcfdb89c5
+* http://liamoc.net/posts/2015-09-10-girards-paradox.html
+* https://homepage.divms.uiowa.edu/~astump/papers/fu-stump-rta-tlca-14.pdf
 * вадлер 
 * https://youtu.be/rp_Eild1aq8?t=1734
 * https://github.com/moonad/Formality-Base/blob/master/STYLE.md
