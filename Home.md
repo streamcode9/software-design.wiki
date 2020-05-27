@@ -1,3 +1,5 @@
+* вадлер 
+* https://youtu.be/rp_Eild1aq8?t=1734
 * https://github.com/moonad/Formality-Base/blob/master/STYLE.md
 * https://github.com/moonad/Formality-Base/issues/2
 * https://digest.metadevelopment.io/
