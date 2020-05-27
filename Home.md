@@ -1,3 +1,4 @@
+* https://github.com/moonad/Formality-Base/blob/master/STYLE.md
 * https://github.com/moonad/Formality-Base/issues/2
 * https://digest.metadevelopment.io/
   * https://tonpa.guru/stream/2020/2020-05-26%20Smalltalk-80.htm
