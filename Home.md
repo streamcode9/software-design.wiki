@@ -1,4 +1,4 @@
-
+* https://www.slideshare.net/mobile/davidwkchen/metro-ui-interaction-design-guidelines-microsoft-techdays-2011
 * https://www.youtube.com/watch?v=3XUKQX4nN8w
 * https://medium.com/@maiavictor/about-induction-on-the-calculus-of-constructions-581fcfdb89c5
 * http://liamoc.net/posts/2015-09-10-girards-paradox.html
