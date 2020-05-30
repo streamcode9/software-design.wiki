@@ -7,7 +7,8 @@ function MyComponent(props) {
 * html js css
 * typescript
 * npm
+* webAssembly
 * testing-library
 * eslint
-* ramda
+* ramda monet daggy
 * https://levelup.gitconnected.com/typesafe-frontend-development-89c7600f2759
