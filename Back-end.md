@@ -5,7 +5,7 @@
 * serilog
 * moq xunit scecFlow
 * automapper fluentValidation fluentAssertion
-* sql
+* sql leveldb qdb
 * akka
 * rust
 * haskell
