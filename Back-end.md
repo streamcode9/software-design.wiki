@@ -12,3 +12,4 @@
 * nodejs
 * mqtt quic
 * gearman ragel 
+* msgpack 
