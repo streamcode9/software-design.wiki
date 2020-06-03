@@ -7,6 +7,7 @@
 * https://github.com/moonad/
 * https://digest.metadevelopment.io/
   * https://tonpa.guru/stream/2020/2020-05-26%20Smalltalk-80.htm
+  * https://github.com/rochus-keller/Smalltalk
   * https://github.com/ddd-crew/ddd-starter-modelling-process
   * https://github.com/donnemartin/system-design-primer
   * https://github.com/StephenCleary/Docs/blob/master/libraries/README.md
