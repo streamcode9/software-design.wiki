@@ -6,7 +6,7 @@
 * ducks-pattern craco npm eslint @testing-lib history msal swr
 * ramda duggy monet
 * formik yup
-* gearman rust haskell
+* gearman rust haskell node ts
     
 ```
     https://github.com/hamler-lang/hamler
