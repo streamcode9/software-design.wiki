@@ -7,7 +7,6 @@
 * ramda duggy monet
 * formik yup
 * gearman rust haskell node ts
-* https://github.com/YBogomolov/workshop-edsl-in-typescript/blob/master/README.md
     
 ```
 * https://github.com/hamler-lang/hamler
