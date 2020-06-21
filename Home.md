@@ -4,7 +4,6 @@
 * mdn (html css js)
 * react-router-scripts-cra-styled-components
 * ducks-pattern craco npm eslint @testing-lib history msal swr
-* ramda duggy monet
 * formik yup
 * gearman rust haskell node ts
     
