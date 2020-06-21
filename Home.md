@@ -7,8 +7,5 @@
 * https://typescript.fun/
 * https://medium.com/@maiavictor/about-induction-on-the-calculus-of-constructions-581fcfdb89c5
   * https://github.com/MaiaVictor/LambdaIO-Formality-Talk
-* https://digest.metadevelopment.io/
-* https://tonpa.guru/stream/2020/2020-05-26%20Smalltalk-80.htm
-* https://github.com/donnemartin/system-design-primer
-  * https://12factor.net/
-  * https://www.reactivemanifesto.org/
+* https://12factor.net/
+* https://www.reactivemanifesto.org/
