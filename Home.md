@@ -2,7 +2,7 @@
 * msdn (c# .net)
 * mdn (html css js)
 * react-router-scripts-cra-styled-components
-* ducks-pattern craco npm eslint @testing-lib history msal swr
+* ducks-pattern npm eslint @testing-lib history msal swr
 * gearman rust haskell node ts
 * https://github.com/hamler-lang/hamler
 * https://typescript.fun/
