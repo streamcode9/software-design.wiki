@@ -11,7 +11,7 @@
 * https://typescript.fun/
 * https://obedparla.com/code/a-visual-guide-to-react-mental-models-part-2-use-state-use-effect-and-lifecycles/
 * https://medium.com/@maiavictor/about-induction-on-the-calculus-of-constructions-581fcfdb89c5
-* https://github.com/moonad/
+  * https://github.com/MaiaVictor/LambdaIO-Formality-Talk
 * https://digest.metadevelopment.io/
 * https://tonpa.guru/stream/2020/2020-05-26%20Smalltalk-80.htm
 * https://github.com/donnemartin/system-design-primer
