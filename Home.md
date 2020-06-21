@@ -1,7 +1,7 @@
 
 * msdn (c# .net)
 * mdn (html css js)
-* react-router-scripts-cra-styled-components
+* react-router-scripts-cra
 * ducks-pattern npm eslint @testing-lib msal swr
 * gearman rust haskell node ts
 * https://typescript.fun/
