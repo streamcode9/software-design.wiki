@@ -4,7 +4,6 @@
 * mdn (html css js)
 * react-router-scripts-cra-styled-components
 * ducks-pattern craco npm eslint @testing-lib history msal swr
-* formik yup
 * gearman rust haskell node ts
     
 
@@ -16,5 +15,4 @@
 * https://github.com/moonad/
 * https://digest.metadevelopment.io/
 * https://tonpa.guru/stream/2020/2020-05-26%20Smalltalk-80.htm
-* https://github.com/ddd-crew/ddd-starter-modelling-process
 * https://github.com/donnemartin/system-design-primer
