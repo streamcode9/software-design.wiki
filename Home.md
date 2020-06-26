@@ -1,5 +1,4 @@
-* voxel
-* https://www.visual-paradigm.com/
+
 * msdn c# .net asp 
 * azure fun log cosmo event blob serviceBus search
 * mdn js css
