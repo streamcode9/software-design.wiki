@@ -1,4 +1,4 @@
-
+* https://conventionalcomments.org/
 * msdn c# .net asp 
 * azure fun log cosmo event blob serviceBus search
 * mdn js css
