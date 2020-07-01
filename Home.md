@@ -3,7 +3,7 @@
 * mdn js css
 * react router cra scss/styled-components
 * npm swr/redux msal
-* rust Haskell gearman FSM node
+* rust Haskell gearman node
 * https://typescript.fun/
 * https://12factor.net/
 * https://www.reactivemanifesto.org/
