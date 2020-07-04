@@ -6,7 +6,7 @@
 ----
 
 * c# .net asp identityServer azure
-* js css react router cra redux npm
+* js css react router cra redux
 
 ----
 
