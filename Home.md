@@ -8,7 +8,7 @@
 * msdn c# .net asp identityServer
 * azure fun log cosmo event blob serviceBus search
 * mdn js css
-* react router cra scss/styled-components
+* react router cra scss
 * npm swr/redux msal
 
 ----
