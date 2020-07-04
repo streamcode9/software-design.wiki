@@ -9,7 +9,7 @@
 * azure fun log cosmo event blob serviceBus search
 * mdn js css
 * react router cra
-* npm swr/redux msal
+* npm redux
 
 ----
 
