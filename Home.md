@@ -5,11 +5,8 @@
 
 ----
 
-* msdn c# .net asp identityServer
-* azure fun log cosmo event blob serviceBus search
-* mdn js css
-* react router cra
-* npm redux
+* c# .net asp identityServer azure
+* js css react router cra redux npm
 
 ----
 
