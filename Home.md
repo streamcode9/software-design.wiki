@@ -11,7 +11,6 @@
 ----
 
 * rust Haskell gearman
-* https://github.com/cisco/ChezScheme
 * https://typescript.fun/
 * https://12factor.net/
 * https://www.reactivemanifesto.org/
