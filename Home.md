@@ -12,6 +12,9 @@
 
 * rust Haskell gearman
 * https://blog.stenmans.org/theBeamBook/
+* js1k.com
+* https://bellard.org/
 * https://typescript.fun/
 * https://12factor.net/
 * https://www.reactivemanifesto.org/
+* tonpa.guru
