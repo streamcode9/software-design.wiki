@@ -5,7 +5,6 @@
 
 ----
 
-* rust gearman
 * https://blog.stenmans.org/theBeamBook/
 * js1k.com
 * https://typescript.fun/
