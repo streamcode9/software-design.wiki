@@ -5,11 +5,6 @@
 
 ----
 
-* c# .net asp identityServer azure
-* js css react router cra redux
-
-----
-
 * rust gearman
 * https://blog.stenmans.org/theBeamBook/
 * js1k.com
