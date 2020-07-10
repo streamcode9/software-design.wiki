@@ -6,7 +6,7 @@
 ----
 
 
-* js1k.com
+* https://js1k.com
 * https://typescript.fun/
 * https://12factor.net/
 * https://www.reactivemanifesto.org/
