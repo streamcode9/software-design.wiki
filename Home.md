@@ -6,7 +6,9 @@
 ----
 
 
-* https://js1k.com
+* code golg/competition 
+  * https://js1k.com
+  * https://js13kgames.com/
 * https://typescript.fun/
 * https://12factor.net/
 * https://www.reactivemanifesto.org/
