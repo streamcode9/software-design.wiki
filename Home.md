@@ -6,3 +6,4 @@
 ----
 * https://typescript.fun/
 * https://12factor.net/
+* js1k formality 
