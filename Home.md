@@ -1,5 +1,5 @@
 * https://www.rust-lang.org/
-* haskell typescript 
+* haskell proj
 * Phoenix MTDV
 * azure .net js
  
