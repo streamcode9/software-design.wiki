@@ -8,4 +8,4 @@
 * azure asp.net react redux - latest
   * https://azure.microsoft.com/ru-ru/free/
   * https://azure.microsoft.com/ru-ru/free/free-account-faq/
-* oak-hlth-uke-book
+* no-oak-hlth-uke-book
