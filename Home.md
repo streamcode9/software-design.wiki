@@ -1,8 +1,8 @@
 * 🏠  
   * 🇳🇴
   * 💪
-  * 📖 
-* ⛏️
+  * 🧐
+  * 📖 | 🔭 | ⛏️
 * ⛴
   * react redux
   * azure
@@ -16,7 +16,7 @@
   * https://fsharpforfunandprofit.com
   * Domain-Driven Design: Tackling Complexity in the Heart of Software - Eric Evans
   * Implementing Domain-Driven Design - Vaughn Vernon 
-* 🪕 🌳 🔭 🌄 ⛺ 🚲 ⛵ 🈯️
+* 🪕 🌳 🌄 ⛺ 🚲 ⛵ 🈯️
 
 
 
