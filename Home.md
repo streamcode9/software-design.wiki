@@ -4,6 +4,7 @@
   * 🧐
   * 📖 | 🪕 | 🔭 | ⛏️
 * ⛴
+  * slides.com
   * react redux
   * azure
   * asp.net
