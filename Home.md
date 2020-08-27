@@ -2,7 +2,7 @@
   * 🇳🇴
   * 💪
   * 🧐
-  * 📖 | 🔭 | ⛏️
+  * 📖 | 🪕 | 🔭 | ⛏️
 * ⛴
   * react redux
   * azure
@@ -15,9 +15,7 @@
   * https://o83.github.io/platform.rs/
   * https://www.rust-lang.org/
   * https://fsharpforfunandprofit.com
-  * Domain-Driven Design: Tackling Complexity in the Heart of Software - Eric Evans
-  * Implementing Domain-Driven Design - Vaughn Vernon 
-* 🪕 🌳 🌄 ⛺ 🚲 ⛵ 🈯️
+* 🌳 🌄 ⛺ 🚲 ⛵ 🈯️
 
 
 
