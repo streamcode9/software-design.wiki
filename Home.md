@@ -14,7 +14,6 @@
   * https://azure.microsoft.com/ru-ru/free/
   * https://azure.microsoft.com/ru-ru/free/free-account-faq/
   * https://www.haskell.org/
-  * https://rocksdb.org/
   * https://www.rust-lang.org/
   * https://fsharpforfunandprofit.com
   * https://developer.mozilla.org/en-US/
