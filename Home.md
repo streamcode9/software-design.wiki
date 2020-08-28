@@ -12,7 +12,6 @@
   * https://azure.microsoft.com/ru-ru/free/free-account-faq/
   * haskell
   * https://rocksdb.org/
-  * https://o83.github.io/platform.rs/
   * https://www.rust-lang.org/
   * https://fsharpforfunandprofit.com
 * 🌳 🌄 ⛺ 🚲 ⛵ 🈯️
