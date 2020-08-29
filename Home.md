@@ -2,7 +2,7 @@
 * 🇳🇴
 * 💪
 * 🧐
-* 📖 | 🪕 | 🔭 | ⛏️ | fsharpforfunandprofit
+* 📖 | 🪕 | ⛏️ | fsharpforfunandprofit
 * 🌳 🌄 ⛺ 🚲 ⛵ 🈯️
 
 
