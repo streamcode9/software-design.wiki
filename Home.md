@@ -1,1 +1,14 @@
-@
+* cyclejs
+* https://semantic.vision/
+* https://endjin.com unity ms
+* DBs data models
+* ReSharper diagram generator for app logic
+* packages & dependencies graph for nodes
+* selenium regression test
+* static code analysis: stylecop, roslyn
+* redux saga
+* prettier
+* create a tsconfig.json file in the root of your project or monorepo, and add...
+    * "allowJs": true /* Allow javascript files to be compiled. */,
+    * "checkJs": true /* Report errors in .js files. */,
+    * and you won't ever need... // @ts-check
