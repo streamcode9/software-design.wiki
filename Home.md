@@ -1,4 +1,3 @@
-* cyclejs
 * https://semantic.vision/
 * https://endjin.com unity ms
 * DBs data models
