@@ -1,3 +1,4 @@
+* hotkeys git-auto
 * https://endjin.com unity ms
 * DBs data models
 * ReSharper diagram generator for app logic
