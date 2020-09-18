@@ -2,7 +2,7 @@
 * DBs data models
 * ReSharper diagram generator for app logic
 * packages & dependencies graph for nodes
-  * rust haskell ClojureCLR
+  * rust
   * svg
 * selenium regression test
 * static code analysis: stylecop, roslyn
