@@ -1,8 +1,9 @@
-* https://semantic.vision/
 * https://endjin.com unity ms
 * DBs data models
 * ReSharper diagram generator for app logic
 * packages & dependencies graph for nodes
+  * rust haskell ClojureCLR
+  * svg
 * selenium regression test
 * static code analysis: stylecop, roslyn
 * redux saga
