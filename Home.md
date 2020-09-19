@@ -1,7 +1,11 @@
 * git-auto
   * rust
 * hotkeys
-* https://endjin.com unity ms
+* https://endjin.com
+  * unity 
+  * https://dotnet.microsoft.com/platform/customers 
+  * https://dotnetfoundation.org/  
+  * ms asp akka ef azure ado uno
 * DBs data models
 * ReSharper diagram generator for app logic
 * packages & dependencies graph for nodes
