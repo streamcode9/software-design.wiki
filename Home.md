@@ -5,7 +5,7 @@
   * unity 
   * https://dotnet.microsoft.com/platform/customers 
   * https://dotnetfoundation.org/  
-  * ms asp akka ef azure ado uno
+  * ms asp akka ef azure ado
 * DBs data models
 * ReSharper diagram generator for app logic
 * packages & dependencies graph for nodes
