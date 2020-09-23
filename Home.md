@@ -1,5 +1,5 @@
 * git-auto
-  * rust
+  * rust haskell
 * hotkeys
 * https://endjin.com
   * unity 
