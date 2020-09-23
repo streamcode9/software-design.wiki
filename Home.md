@@ -8,9 +8,7 @@
   * ms asp akka ef azure ado
 * DBs data models
 * ReSharper diagram generator for app logic
-* packages & dependencies graph for nodes
-  * rust
-  * svg
+* packages & dependencies graph for nodes => svg
 * selenium regression test
 * static code analysis: stylecop, roslyn
 * redux saga
