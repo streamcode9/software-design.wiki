@@ -2,10 +2,9 @@
   * rust haskell
 * apps + hotkeys
 * https://endjin.com
-  * unity jetbrains
-  * https://dotnet.microsoft.com/platform/customers 
+  * ms unity jetbrains godaddy stackoverflow
   * https://dotnetfoundation.org/  
-  * ms asp akka ef azure ado
+  * asp akka ef azure ado
 * DBs data models
 * ReSharper diagram generator for app logic
 * packages & dependencies graph for nodes => svg
