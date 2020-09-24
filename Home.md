@@ -1,6 +1,6 @@
 * git-auto
   * rust haskell
-* apps + editor/ide hotkeys
+* apps + hotkeys
 * https://endjin.com
   * unity jetbrains
   * https://dotnet.microsoft.com/platform/customers 
