@@ -2,7 +2,7 @@
   * rust haskell
 * apps + editor/ide hotkeys
 * https://endjin.com
-  * unity 
+  * unity jetbrains
   * https://dotnet.microsoft.com/platform/customers 
   * https://dotnetfoundation.org/  
   * ms asp akka ef azure ado
