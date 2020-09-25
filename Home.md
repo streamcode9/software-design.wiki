@@ -1,6 +1,7 @@
 * git-auto
   * rust haskell
 * apps + hotkeys
+  * vs: code snippet
 * https://endjin.com
   * ms unity jetbrains godaddy stackoverflow
   * https://dotnetfoundation.org/  
