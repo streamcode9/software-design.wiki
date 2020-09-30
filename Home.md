@@ -3,9 +3,6 @@
 * apps + hotkeys
   * vs: code snippet
 * https://endjin.com
-  * ms unity jetbrains godaddy stackoverflow
-  * https://dotnetfoundation.org/  
-  * asp akka ef azure ado
 * DBs data models
 * ReSharper diagram generator for app logic
 * packages & dependencies graph for nodes => svg
