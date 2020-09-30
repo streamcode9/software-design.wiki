@@ -15,5 +15,3 @@
     * and you won't ever need... // @ts-check
 * https://en.wikipedia.org/wiki/Roy_Fielding
   * http://day8.github.io/re-frame/
-  * https://github.com/reagent-project/reagent
-  * elm architecture
