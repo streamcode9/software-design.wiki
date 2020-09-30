@@ -2,9 +2,8 @@
   * rust haskell
 * apps + hotkeys
   * vs: code snippet
-* https://endjin.com
 * DBs data models
-* ReSharper diagram generator for app logic
+* diagram generator for app logic
 * packages & dependencies graph for nodes => svg
 * selenium regression test
 * static code analysis: stylecop, roslyn
