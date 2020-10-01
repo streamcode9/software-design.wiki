@@ -13,5 +13,4 @@
     * "allowJs": true /* Allow javascript files to be compiled. */,
     * "checkJs": true /* Report errors in .js files. */,
     * and you won't ever need... // @ts-check
-* https://en.wikipedia.org/wiki/Roy_Fielding
-  * http://day8.github.io/re-frame/
+* http://day8.github.io/re-frame/
