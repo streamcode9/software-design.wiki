@@ -1,4 +1,3 @@
-* apps
 * vs
   * hotkeys
   * https://www.syncfusion.com/blogs/post/15-tips-to-increase-your-productivity-in-visual-studio-2019.aspx
