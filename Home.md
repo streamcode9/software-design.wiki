@@ -7,7 +7,6 @@
   * rust haskell
 * diagram generator for app logic
 * packages & dependencies graph for nodes => svg
-* selenium regression test
 * static code analysis: stylecop, roslyn
 * redux saga
 * prettier
