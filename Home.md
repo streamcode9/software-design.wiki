@@ -4,11 +4,8 @@
   * https://docs.microsoft.com/en-us/visualstudio/ide/productivity-features?view=vs-2019
   * https://aka.ms/vstproductivity
 * DBs data models => generate manually
-* diagram generator for app logic
-* packages & dependencies graph for nodes => svg
-* static code analysis: stylecop, roslyn
+* diagram generator for app logic => resharper
 * redux saga
-* prettier
 * create a tsconfig.json file in the root of your project or monorepo, and add...
     * "allowJs": true /* Allow javascript files to be compiled. */,
     * "checkJs": true /* Report errors in .js files. */,
