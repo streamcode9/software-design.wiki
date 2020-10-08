@@ -11,4 +11,4 @@
     * "checkJs": true /* Report errors in .js files. */,
     * and you won't ever need... // @ts-check
 * http://day8.github.io/re-frame/
-* rs/c/cpp/d/asm scm erl hs lua TCL/TK | csc js sql
+* rs/c/cpp/d/asm scm erl hs lua TCL/TK Io | csc js sql
