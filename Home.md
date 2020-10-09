@@ -9,7 +9,7 @@
 * Андрей Столяров: "Программирование: введение в профессию. Том IV: парадигмы" http://www.stolyarov.info/books/programming_intro/vol4
 * Стефан Дэвис: "C++ для чайников" https://www.ozon.ru/context/detail/id/32167395
 
-* vim emacs formality SQLite 
+* vim emacs SQLite 
 * vs
   * hotkeys
   * https://www.syncfusion.com/blogs/post/15-tips-to-increase-your-productivity-in-visual-studio-2019.aspx
@@ -23,4 +23,4 @@
     * "checkJs": true /* Report errors in .js files. */,
     * and you won't ever need... // @ts-check
 * http://day8.github.io/re-frame/
-* rs/c/cpp/d/asm scm sml erl lua Io | csc js sql
+* rs/c/cpp/d/asm scm formality/sml erl lua | csc js sql
