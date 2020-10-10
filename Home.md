@@ -9,7 +9,7 @@
 * Андрей Столяров: "Программирование: введение в профессию. Том IV: парадигмы" http://www.stolyarov.info/books/programming_intro/vol4
 * Стефан Дэвис: "C++ для чайников" https://www.ozon.ru/context/detail/id/32167395
 
-* vim emacs SQLite 
+* vim emacs
 * vs
   * hotkeys
   * https://www.syncfusion.com/blogs/post/15-tips-to-increase-your-productivity-in-visual-studio-2019.aspx
