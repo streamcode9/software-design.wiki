@@ -12,6 +12,7 @@
     * and you won't ever need... // @ts-check
 * http://day8.github.io/re-frame/
 * rs/c/cpp/asm formality/sml erl/scm/io | csc js sql
+  * https://fsharpforfunandprofit.com/
   * finite state machine
   * SQLite SDL Boost STL https://github.com/microsoft/vcpkg
   * https://www.goodreads.com/book/show/3396933-the-art-of-game-design
