@@ -1,4 +1,4 @@
-* https://github.com/microsoft/vcpkg
+* SQLite SDL Boost STL https://github.com/microsoft/vcpkg
 * https://www.goodreads.com/book/show/3396933-the-art-of-game-design
 * Адре Ламота: "Программирование игр для Windows" https://www.ozon.ru/context/detail/id/1375980
 * Александр Степанов: "Начала программирования" https://www.ozon.ru/context/detail/id/6279127
