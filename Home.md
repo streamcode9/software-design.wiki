@@ -4,7 +4,7 @@
   * https://docs.microsoft.com/en-us/visualstudio/ide/productivity-features?view=vs-2019
   * https://aka.ms/vstproductivity
 * http://day8.github.io/re-frame/
-* rs/c/cpp/asm formality/sml erl/scm/io | csc js sql
+* rs/c/cpp/asm | csc js sql
   * https://fsharpforfunandprofit.com/
   * finite state machine
   * SQLite SDL Boost STL https://github.com/microsoft/vcpkg
