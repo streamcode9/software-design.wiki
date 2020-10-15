@@ -5,7 +5,6 @@
   * https://aka.ms/vstproductivity
 * http://day8.github.io/re-frame/
 * rs/c/cpp/asm | csc js sql
-  * https://fsharpforfunandprofit.com/
   * finite state machine
   * https://github.com/microsoft/vcpkg
   * https://www.goodreads.com/book/show/3396933-the-art-of-game-design
