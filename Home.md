@@ -3,14 +3,9 @@
   * https://www.syncfusion.com/blogs/post/15-tips-to-increase-your-productivity-in-visual-studio-2019.aspx
   * https://docs.microsoft.com/en-us/visualstudio/ide/productivity-features?view=vs-2019
   * https://aka.ms/vstproductivity
-* http://day8.github.io/re-frame/
+
 * rs/c/cpp/asm | csc js sql
-  * finite state machine
   * https://github.com/microsoft/vcpkg
-  * https://www.goodreads.com/book/show/3396933-the-art-of-game-design
-  * Адре Ламота: "Программирование игр для Windows" https://www.ozon.ru/context/detail/id/1375980
-  * Александр Степанов: "Начала программирования" https://www.ozon.ru/context/detail/id/6279127
-  * Robert Nystrom: "Game Programming Patterns" https://gameprogrammingpatterns.com
   * Андрей Столяров: "Программирование: введение в профессию. Том 1: азы программирования" http://www.stolyarov.info/books/programming_intro/vol1
   * Андрей Столяров: "Программирование: введение в профессию. II: низкоуровневое программирование" http://www.stolyarov.info/books/programming_intro/vol2
   * Андрей Столяров: "Программирование: введение в профессию. III: системы и сети" http://www.stolyarov.info/books/programming_intro/vol3
