@@ -11,4 +11,3 @@
   * Андрей Столяров: "Программирование: введение в профессию. III: системы и сети" http://www.stolyarov.info/books/programming_intro/vol3
   * Андрей Столяров: "Программирование: введение в профессию. Том IV: парадигмы" http://www.stolyarov.info/books/programming_intro/vol4
   * Стефан Дэвис: "C++ для чайников" https://www.ozon.ru/context/detail/id/32167395
-  * vim emacs
