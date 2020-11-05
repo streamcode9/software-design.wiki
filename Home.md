@@ -3,3 +3,7 @@
 * https://docs.microsoft.com/en-us/visualstudio/ide/productivity-features?view=vs-2019
 * https://aka.ms/vstproductivity
 * erl 12factorApp
+* https://www.oasis-open.org/org
+* https://www.corba.org/
+* https://www.omg.org/spec/CORBA/About-CORBA/
+* https://en.wikipedia.org/wiki/Service-oriented_architecture
