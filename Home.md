@@ -7,3 +7,4 @@
 * https://www.corba.org/
 * https://www.omg.org/spec/CORBA/About-CORBA/
 * https://en.wikipedia.org/wiki/Service-oriented_architecture
+* https://www.iso.org/ics/35/x/
