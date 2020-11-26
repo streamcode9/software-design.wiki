@@ -5,4 +5,3 @@
 * ---
 * https://docs.microsoft.com/en-us/azure/azure-functions/durable/durable-functions-entities?tabs=csharp
 * https://microservices.io/
-* https://docs.particular.net/nservicebus/sagas/
