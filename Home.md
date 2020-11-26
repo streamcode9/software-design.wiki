@@ -1,4 +1,3 @@
-* erl 12factorApp togaf spdk 
 * https://www.oasis-open.org/org
 * https://www.corba.org/
 * https://www.omg.org/spec/CORBA/About-CORBA/
