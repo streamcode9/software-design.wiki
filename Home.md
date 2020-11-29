@@ -1,7 +1,1 @@
-* https://www.oasis-open.org/org
-* https://www.corba.org/
-* https://www.omg.org/spec/CORBA/About-CORBA/
-* https://en.wikipedia.org/wiki/Service-oriented_architecture
-* ---
-* https://docs.microsoft.com/en-us/azure/azure-functions/durable/durable-functions-entities?tabs=csharp
-* https://microservices.io/
+:>
