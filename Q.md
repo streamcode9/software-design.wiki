@@ -1,3 +1,5 @@
+https://danluu.com/input-lag/
+
 10 Ways to Make Money as a Developer!
 
 1. Blogging
