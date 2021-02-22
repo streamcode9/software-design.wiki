@@ -17,4 +17,5 @@ practice
 --- --- ---
 git operations automation tool
 visualization tool: get list of projects by folders
+*/
 ```
