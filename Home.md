@@ -3,11 +3,10 @@
 --- --- ---
 theory
 --- --- ---
-hardware asm c
-rust
+hardware asm c rust
 c# erl(n2o)
 js(ninja)
-formality
+sml/f#/formality
 concepts software engineering
 mtdv
 
