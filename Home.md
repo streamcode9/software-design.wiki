@@ -3,7 +3,7 @@
 --- --- ---
 theory
 --- --- ---
-hardware asm c rust
+hardware asm c rust https://learncodethehardway.org/c/
 c# erl(n2o)
 js(ninja) https://iolanguage.org
 sml/f#
