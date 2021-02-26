@@ -31,5 +31,5 @@ visualization tool: get a list of projects by folders
 //    monads, dups, dependencies, implicit dependencies/events/checks/triggers
 // Bugs alerting, finding, and fixing must be easy
 // It must easy to prove system correctness. Strong types and tests
-// How to code, how to choose technologies/approaches/teams/priorities/features/bugs/etc
+// How to code, how to choose technologies/architecture/approaches/teams/priorities/features/bugs/etc
 ```
