@@ -19,18 +19,18 @@ git operations automation tool
 visualization tool: get a list of projects by folders
 */
 
-// - I am developing a product, focus for me is business logic, features delivery
-// - I want to use some out-of-box technical solution that is time tested, robust,
+// I am developing a product, focus for me is business logic, features delivery
+// I want to use some out-of-box technical solution that is time tested, robust,
 //   and avoid inventing the wheel - just plag&play
-// * Best practicies, architecture, [anti]patterns
+// * Best practices, architecture, [anti]patterns
 // - Product must be easy to maintain with a small number of people, with occasional committers
-// Modern code must live comfortably with legacy one and both are evolving
+// - Modern code must live comfortably with legacy one and both are evolving
 // There are a log of 3rd party integrations that comes, goes, changes
 // Continuously delivery - ideally each day
-// Clean code base, data flow, minimalism.
+// - Clean code base, data flow, minimalism.
 // No black magic, inheritance, implicit behavior (middleware, attributes, weak connections),
 //    monads, dups, dependencies, implicit dependencies/events/checks/triggers
-// Bugs alerting, finding, and fixing must be easy
-// It must easy to prove system correctness. Strong types and tests
-// How to code, how to choose technologies/architecture/approaches/teams/priorities/features/bugs/etc
+// - Bugs alerting, finding, and fixing must be easy
+// - It must easy to prove system correctness. Strong types and tests
+// - How to code, how to choose technologies/architecture/approaches/teams/priorities/features/bugs/etc
 ```
