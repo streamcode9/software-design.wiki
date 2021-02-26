@@ -33,4 +33,6 @@ visualization tool: get a list of projects by folders
 // - Bugs alerting, finding, and fixing must be easy
 // - It must easy to prove system correctness. Strong types and tests
 // - How to code, how to choose technologies/architecture/approaches/teams/priorities/features/bugs/etc
+// Want to have full control of a system, make it more understandable, how changes in one place influence another?
+//      Visualize nodes' connections and data flow between them.
 ```
