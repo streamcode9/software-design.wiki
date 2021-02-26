@@ -27,4 +27,5 @@ visualization tool: get list of projects by folders
 // 6 Clean code base, data flow, minimalism. No black magic, inheritance, implicit behavior (middleware, attributes, weak connections), monads, dups, dependencies, implicit dependencies/events/checks/triggers
 // 7 Bugs alerting, finding and fixing must be easy
 // 8 It must easy to proof system correctness. Strong types and tests
+// How to code, how to choose technologies/approaches/teams/priorities/features/bugs/etc
 ```
