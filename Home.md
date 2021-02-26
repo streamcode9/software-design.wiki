@@ -3,7 +3,7 @@
 --- --- ---
 theory
 --- --- ---
-hardware asm c rust https://learncodethehardway.org/c/
+hardware asm c rust https://learncodethehardway.org/c/ https://en.wikipedia.org/wiki/The_C_Programming_Language
 c# erl(n2o)
 js(ninja) https://iolanguage.org
 sml/f#
