@@ -5,7 +5,7 @@ theory
 --- --- ---
 hardware asm c rust
 c# erl(n2o)
-js(ninja)
+js(ninja) https://iolanguage.org
 sml/f#
 formality/Peter Landin/Carry Howard correspondence/Liner types and linear logic of Girar/Propositions as types
 concepts software engineering
