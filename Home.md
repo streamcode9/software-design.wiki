@@ -18,4 +18,8 @@ practice
 git operations automation tool
 visualization tool: get list of projects by folders
 */
+
+// 1 I am developing a product, focus for me is business logic, features delivery
+// 2 I want to use some out-of-box technical solution that is time tested, robust, and avoid inventing the wheel
+// 3 Product must be easy to maintain with a small number of people, with occasional committers
 ```
