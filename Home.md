@@ -24,5 +24,7 @@ visualization tool: get list of projects by folders
 // 3 Product must be easy to maintain with a small number of people, with occasional committers
 // 4 Modern code must live comfortably with legacy one
 // 5 Continuously delivery - ideally each day
-// 6 Clean code base, data flow, minimalism
+// 6 Clean code base, data flow, minimalism. No black magic, inheritance, implicit behavior (middleware, attributes, weak connections), monads, dups, dependencies, implicit dependencies/events/checks/triggers
+// 7 Bugs alerting, finding and fixing must be easy
+// 8 It must easy to proof system correctness. Strong types and tests
 ```
