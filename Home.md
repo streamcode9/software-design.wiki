@@ -19,6 +19,7 @@ git operations automation tool
 visualization tool: get a list of projects by folders
 */
 
+// What is the absolute minimum set of knowledge allows to build robust systems?
 // I am developing a product, focus for me is business logic, features delivery
 // I want to use some out-of-box technical solution that is time tested, robust,
 //   and avoid inventing the wheel - just plag&play
