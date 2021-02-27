@@ -36,4 +36,5 @@ visualization tool: get a list of projects by folders
 // - How to code, how to choose technologies/architecture/approaches/teams/priorities/features/bugs/etc
 // Want to have full control of a system, make it more understandable, how changes in one place influence another?
 //      Visualize nodes' connections and data flow between them.
+// * https://plantuml.com/ru/   https://www.planttext.com/
 ```
