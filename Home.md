@@ -23,6 +23,7 @@ visualization tool: get a list of projects by folders
 // I am developing a product, focus for me is business logic, features delivery
 // I want to use some out-of-box technical solution that is time tested, robust,
 //   and avoid inventing the wheel - just plag&play
+// !!! I want to have a list of conventions forming some guidelines, and a set of automated checks to verify those conventions are not broken
 // * Best practices, architecture, [anti]patterns
 // - Product must be easy to maintain with a small number of people, with occasional committers
 // - Modern code must live comfortably with legacy one and both are evolving
