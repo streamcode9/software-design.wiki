@@ -3,7 +3,10 @@
 --- --- ---
 theory
 --- --- ---
-hardware asm c rust https://learncodethehardway.org/c/ https://en.wikipedia.org/wiki/The_C_Programming_Language
+hardware asm c rust
+  https://learncodethehardway.org/c/
+  https://en.wikipedia.org/wiki/The_C_Programming_Language
+  https://github.com/eholk/PrimitiveComputing
 c# erl(n2o)
 js(ninja) https://iolanguage.org
 sml/f#
