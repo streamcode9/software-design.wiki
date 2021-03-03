@@ -7,6 +7,8 @@ hardware asm c rust
   https://learncodethehardway.org/c/
   https://en.wikipedia.org/wiki/The_C_Programming_Language
   https://github.com/eholk/PrimitiveComputing
+  https://news.quelsolaar.com/
+  https://www.yodaiken.com/
 c# erl(n2o)
 js(ninja) https://iolanguage.org
 sml/f#
