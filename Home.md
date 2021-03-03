@@ -10,7 +10,7 @@ hardware asm c rust
   https://news.quelsolaar.com/
   https://www.yodaiken.com/
 c# erl(n2o)
-js(ninja) https://iolanguage.org
+js(ninja) https://iolanguage.org http://tiarkrompf.github.io/notes/?/smooth-tree-animation/aside13
 sml/f#
 formality/Peter Landin/Carry Howard correspondence/Liner types and linear logic of Girar/Propositions as types
 concepts software engineering
