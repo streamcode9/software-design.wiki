@@ -1,0 +1,1 @@
+* Architecture is a decision-making and delegation system for complexity and risk management.
