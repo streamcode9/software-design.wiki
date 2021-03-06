@@ -9,3 +9,6 @@
     * checklists
   * evolution (continuous aligning with business)
 * Conway's law
+* Refactoring
+* Principles
+
