@@ -6,5 +6,6 @@
     * quality attributes and its priorities
   * decisions log (ADR architecture decision record)
   * control (automation, metrics)
+    * checklists
   * evolution (continuous aligning with business)
-
+* Conway's law
