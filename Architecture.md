@@ -18,3 +18,4 @@
   * reduce knowledge fragmentation
   * take into account continuous changes and evolution
 * Communication skills, лид должен привносить ясность в проект
+* DDD
