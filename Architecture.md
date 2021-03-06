@@ -11,4 +11,4 @@
 * Conway's law
 * Refactoring
 * Principles
-
+* Communication skills, лид должен привносить ясность в проект
