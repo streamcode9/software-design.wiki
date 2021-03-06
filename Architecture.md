@@ -3,7 +3,8 @@
 * Engineering - context, restrictions, trade-offs
 * Processes
   * audit (system overview, requirements collection, patterns collection)
+    * quality attributes and its priorities
   * decisions log (ADR architecture decision record)
-  * control
-  * evolution
+  * control (automation, metrics)
+  * evolution (continuous aligning with business)
 
