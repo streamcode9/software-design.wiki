@@ -9,6 +9,7 @@ hardware asm c
   https://github.com/eholk/PrimitiveComputing
   https://news.quelsolaar.com/
   https://www.yodaiken.com/
+  https://gankra.github.io/blah/text-hates-you/
 c# erl(n2o)
 js(ninja) http://tiarkrompf.github.io/notes/?/smooth-tree-animation/aside13
 sml/f#
