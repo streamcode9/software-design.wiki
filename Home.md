@@ -18,12 +18,7 @@ concepts software engineering
 mtdv
 
 
---- --- ---
-practice
---- --- ---
-git operations automation tool
-visualization tool: get a list of projects by folders
-*/
+
 
 // What is the absolute minimum set of knowledge allows to build robust systems and maintain?
 // I am developing a product, focus for me is business logic, features delivery
