@@ -11,7 +11,7 @@ hardware asm c
   https://www.yodaiken.com/
   https://gankra.github.io/blah/text-hates-you/
 c# erl(n2o)
-js(ninja) http://tiarkrompf.github.io/notes/?/smooth-tree-animation/aside13
+js http://tiarkrompf.github.io/notes/?/smooth-tree-animation/aside13
 sml/f#
 formality/Peter Landin/Carry Howard correspondence/Liner types and linear logic of Girar/Propositions as types
 concepts software engineering
