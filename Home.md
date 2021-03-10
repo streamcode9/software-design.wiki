@@ -12,7 +12,7 @@ hardware asm c
   https://gankra.github.io/blah/text-hates-you/
 c# erl(n2o)
 js http://tiarkrompf.github.io/notes/?/smooth-tree-animation/aside13
-sml/f#
+sml
 formality/Peter Landin/Carry Howard correspondence/Liner types and linear logic of Girar/Propositions as types
 concepts software engineering
 mtdv
@@ -20,7 +20,8 @@ mtdv
 
 
 
-// !!! I want to have a list of conventions forming some guidelines, and a set of automated checks to verify those conventions are not broken
+// I want to have a list of conventions forming some guidelines,
+// and a set of automated checks to verify those conventions are not broken
 // * Best practices, architecture, [anti]patterns
 // - Modern code must live comfortably with legacy one and both are evolving
 // There are a log of 3rd party integrations that comes, goes, changes
@@ -30,9 +31,6 @@ mtdv
 //    monads, dups, dependencies, implicit dependencies/events/checks/triggers
 // - Bugs alerting, finding, and fixing must be easy
 // - It must easy to prove system correctness. Strong types and tests
-// - How to code, how to choose technologies/architecture/approaches/teams/priorities/features/bugs/etc
-// Want to have full control of a system, make it more understandable, how changes in one place influence another?
-//      Visualize nodes' connections and data flow between them.
 // * https://plantuml.com/ru/   https://www.planttext.com/
 /*
     Infrastructure map (how data flows through services/servers/network and how it scales)
