@@ -1,6 +1,7 @@
 
 hardware asm c
-  https://learncodethehardway.org/c/
+
+https://learncodethehardway.org/c/
   https://en.wikipedia.org/wiki/The_C_Programming_Language
   https://github.com/eholk/PrimitiveComputing
   https://news.quelsolaar.com/
@@ -10,9 +11,13 @@ hardware asm c
 c# erl(n2o)
 
 js http://tiarkrompf.github.io/notes/?/smooth-tree-animation/aside13
+
 sml
+
 formality/Peter Landin/Carry Howard correspondence/Liner types and linear logic of Girar/Propositions as types
+
 concepts software engineering
+
 mtdv
 
 
