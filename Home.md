@@ -1,4 +1,4 @@
-``` js
+
 /*
 --- --- ---
 theory
@@ -49,4 +49,3 @@ mtdv
     https://www.youtube.com/watch?v=6m4XPje76WU
     https://www.youtube.com/watch?v=_Kex5hwGE-w
 */
-```
