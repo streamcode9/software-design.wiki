@@ -4,13 +4,17 @@ hardware asm c
 https://learncodethehardway.org/c/
   https://en.wikipedia.org/wiki/The_C_Programming_Language
   https://github.com/eholk/PrimitiveComputing
-  https://news.quelsolaar.com/
-  https://www.yodaiken.com/
+
+https://news.quelsolaar.com/
+
+https://www.yodaiken.com/
   https://gankra.github.io/blah/text-hates-you/
 
 c# erl(n2o)
 
-js http://tiarkrompf.github.io/notes/?/smooth-tree-animation/aside13
+js
+
+http://tiarkrompf.github.io/notes/?/smooth-tree-animation/aside13
 
 sml
 
@@ -19,9 +23,6 @@ formality/Peter Landin/Carry Howard correspondence/Liner types and linear logic 
 concepts software engineering
 
 mtdv
-
-
-
 
 I want to have a list of conventions forming some guidelines,
 and a set of automated checks to verify those conventions are not broken
@@ -65,5 +66,7 @@ limit the number of ways you can do that.
 
 Ideally - having as few options as possible, every feature should be similar technically to others.
     https://github.com/Shopify/packwerk
-    https://www.youtube.com/watch?v=6m4XPje76WU
-    https://www.youtube.com/watch?v=_Kex5hwGE-w
+
+https://www.youtube.com/watch?v=6m4XPje76WU
+
+https://www.youtube.com/watch?v=_Kex5hwGE-w
