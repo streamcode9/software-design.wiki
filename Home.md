@@ -45,25 +45,25 @@ https://plantuml.com/ru/
 
 https://www.planttext.com/
 
-    Infrastructure map (how data flows through services/servers/network and how it scales)
+Infrastructure map (how data flows through services/servers/network and how it scales)
 
-    Architectural layers map (what subsystems you have for storing/transforming data)
+Architectural layers map (what subsystems you have for storing/transforming data)
 
-    Bounded contexts (how your logical services are split and mapped to architecture)
+Bounded contexts (how your logical services are split and mapped to architecture)
 
-    Main use cases dataflows (CRUD operations, data streaming/pushes, auth, payments) 
+Main use cases dataflows (CRUD operations, data streaming/pushes, auth, payments) 
 
-    Limit the number of patterns used for similar use cases
+Limit the number of patterns used for similar use cases
 
-    Limit the number of cross-context dependencies
+Limit the number of cross-context dependencies
 
-    Tests for main/critical use cases (ideally integration tests - starting from UI interactions)
+Tests for main/critical use cases (ideally integration tests - starting from UI interactions)
 
 document all different ways you can add a new feature.
 
 limit the number of ways you can do that.
 
-    Ideally - having as few options as possible, every feature should be similar technically to others.
+Ideally - having as few options as possible, every feature should be similar technically to others.
     https://github.com/Shopify/packwerk
     https://www.youtube.com/watch?v=6m4XPje76WU
     https://www.youtube.com/watch?v=_Kex5hwGE-w
