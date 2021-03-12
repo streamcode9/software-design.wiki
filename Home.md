@@ -57,11 +57,12 @@ https://www.planttext.com/
     Limit the number of cross-context dependencies
 
     Tests for main/critical use cases (ideally integration tests - starting from UI interactions)
-    document all different ways you can add a new feature.
-    limit the number of ways you can do that.
+
+document all different ways you can add a new feature.
+
+limit the number of ways you can do that.
 
     Ideally - having as few options as possible, every feature should be similar technically to others.
     https://github.com/Shopify/packwerk
     https://www.youtube.com/watch?v=6m4XPje76WU
     https://www.youtube.com/watch?v=_Kex5hwGE-w
-*/
