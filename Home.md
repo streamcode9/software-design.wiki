@@ -65,7 +65,8 @@ document all different ways you can add a new feature.
 limit the number of ways you can do that.
 
 Ideally - having as few options as possible, every feature should be similar technically to others.
-    https://github.com/Shopify/packwerk
+
+https://github.com/Shopify/packwerk
 
 https://www.youtube.com/watch?v=6m4XPje76WU
 
