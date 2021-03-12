@@ -30,13 +30,15 @@ Best practices, architecture, [anti]patterns
 
 Modern code must live comfortably with legacy one and both are evolving
 
-There are a log of 3rd party integrations that comes, goes, changes
+Continuously delivery - ideally each day
 
-// Continuously delivery - ideally each day
-// - Clean code base, data flow, minimalism.
-// No black magic, inheritance, implicit behavior (middleware, attributes, weak connections),
-//    monads, dups, dependencies, implicit dependencies/events/checks/triggers
-// - Bugs alerting, finding, and fixing must be easy
+Clean code base, data flow, minimalism.
+
+No black magic, inheritance, implicit behavior (middleware, attributes, weak connections),
+monads, dups, dependencies, implicit dependencies/events/checks/triggers
+
+Bugs alerting, finding, and fixing must be easy
+
 // - It must easy to prove system correctness. Strong types and tests
 // * https://plantuml.com/ru/   https://www.planttext.com/
 /*
