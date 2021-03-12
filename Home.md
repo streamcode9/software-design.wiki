@@ -23,8 +23,9 @@ mtdv
 
 
 
-// I want to have a list of conventions forming some guidelines,
-// and a set of automated checks to verify those conventions are not broken
+I want to have a list of conventions forming some guidelines,
+and a set of automated checks to verify those conventions are not broken
+
 // * Best practices, architecture, [anti]patterns
 // - Modern code must live comfortably with legacy one and both are evolving
 // There are a log of 3rd party integrations that comes, goes, changes
