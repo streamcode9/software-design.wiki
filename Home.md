@@ -45,12 +45,13 @@ https://plantuml.com/ru/
 
 https://www.planttext.com/
 
-
     Infrastructure map (how data flows through services/servers/network and how it scales)
-    Architectural layers map (what subsystems you have for storing/transforming data)
-    Bounded contexts (how your logical services are split and mapped to architecture)
-    Main use cases dataflows (CRUD operations, data streaming/pushes, auth, payments) 
 
+    Architectural layers map (what subsystems you have for storing/transforming data)
+
+    Bounded contexts (how your logical services are split and mapped to architecture)
+
+    Main use cases dataflows (CRUD operations, data streaming/pushes, auth, payments) 
 
     Limit the number of patterns used for similar use cases
 
