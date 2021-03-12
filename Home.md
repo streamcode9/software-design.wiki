@@ -37,11 +37,15 @@ Clean code base, data flow, minimalism.
 No black magic, inheritance, implicit behavior (middleware, attributes, weak connections),
 monads, dups, dependencies, implicit dependencies/events/checks/triggers
 
-Bugs alerting, finding, and fixing must be easy
+Bugs alerting, finally
 
-// - It must easy to prove system correctness. Strong types and tests
-// * https://plantuml.com/ru/   https://www.planttext.com/
-/*
+prove system correctness. Strong types and tests
+
+https://plantuml.com/ru/
+
+https://www.planttext.com/
+
+
     Infrastructure map (how data flows through services/servers/network and how it scales)
     Architectural layers map (what subsystems you have for storing/transforming data)
     Bounded contexts (how your logical services are split and mapped to architecture)
@@ -49,10 +53,13 @@ Bugs alerting, finding, and fixing must be easy
 
 
     Limit the number of patterns used for similar use cases
+
     Limit the number of cross-context dependencies
+
     Tests for main/critical use cases (ideally integration tests - starting from UI interactions)
     document all different ways you can add a new feature.
-    limit the number of ways you can do that. 
+    limit the number of ways you can do that.
+
     Ideally - having as few options as possible, every feature should be similar technically to others.
     https://github.com/Shopify/packwerk
     https://www.youtube.com/watch?v=6m4XPje76WU
