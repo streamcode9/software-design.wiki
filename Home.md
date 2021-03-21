@@ -54,9 +54,8 @@ Architectural layers map (what subsystems you have for storing/transforming data
 
 Bounded contexts (how your logical services are split and mapped to architecture)
 
-Main use cases dataflows (CRUD operations, data streaming/pushes, auth, payments) 
+Main use cases dataflows (CRUD operations, data streaming/pushes, auth, payments)
 
-Limit the number of patterns used for similar use cases
 
 Limit the number of cross-context dependencies
 
