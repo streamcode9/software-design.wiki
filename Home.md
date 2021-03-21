@@ -1,10 +1,6 @@
 SEI
 
 
-https://siriniok.me/learning/2018/09/01/mit-challenge/
-
-
-
 hardware asm c
 
 https://learncodethehardway.org/c/
