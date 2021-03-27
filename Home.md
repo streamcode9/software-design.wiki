@@ -1,6 +1,3 @@
-SEI
-
-
 https://learncodethehardway.org/c/
   https://en.wikipedia.org/wiki/The_C_Programming_Language
   https://github.com/eholk/PrimitiveComputing
@@ -16,13 +13,7 @@ js
 
 http://tiarkrompf.github.io/notes/?/smooth-tree-animation/aside13
 
-sml
-
-formality/Peter Landin/Carry Howard correspondence/Liner types and linear logic of Girar/Propositions as types
-
-concepts software engineering
-
-mtdv
+formality
 
 I want to have a list of conventions forming some guidelines,
 and a set of automated checks to verify those conventions are not broken
