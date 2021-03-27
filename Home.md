@@ -1,8 +1,6 @@
 SEI
 
 
-hardware asm c
-
 https://learncodethehardway.org/c/
   https://en.wikipedia.org/wiki/The_C_Programming_Language
   https://github.com/eholk/PrimitiveComputing
