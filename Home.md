@@ -16,8 +16,6 @@ js
 
 http://tiarkrompf.github.io/notes/?/smooth-tree-animation/aside13
 
-formality
-
 I want to have a list of conventions forming some guidelines,
 and a set of automated checks to verify those conventions are not broken
 
