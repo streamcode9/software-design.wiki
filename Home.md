@@ -30,8 +30,6 @@ Clean code base, data flow, minimalism.
 No black magic, inheritance, implicit behavior (middleware, attributes, weak connections),
 monads, dups, dependencies, implicit dependencies/events/checks/triggers
 
-Bugs alerting
-
 prove system correctness. Strong types and tests
 
 https://plantuml.com/ru/
