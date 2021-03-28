@@ -1,7 +1,3 @@
-https://learncodethehardway.org/c/
-
-https://github.com/eholk/PrimitiveComputing
-
 https://news.quelsolaar.com/
 
 https://www.yodaiken.com/
