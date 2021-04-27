@@ -13,8 +13,6 @@ Best practices, architecture, [anti]patterns
 
 Modern code must live comfortably with legacy one and both are evolving
 
-Continuously delivery - ideally each day
-
 Clean code base, data flow, minimalism.
 
 No black magic, inheritance, implicit behavior (middleware, attributes, weak connections),
