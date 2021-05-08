@@ -1,7 +1,3 @@
-https://news.quelsolaar.com/
-
-https://www.yodaiken.com/
-
 https://gankra.github.io/blah/text-hates-you/
 
 http://tiarkrompf.github.io/notes/?/smooth-tree-animation/aside13
