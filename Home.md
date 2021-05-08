@@ -1,5 +1,3 @@
-https://gankra.github.io/blah/text-hates-you/
-
 http://tiarkrompf.github.io/notes/?/smooth-tree-animation/aside13
 
 I want to have a list of conventions forming some guidelines,
