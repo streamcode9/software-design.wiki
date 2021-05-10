@@ -3,11 +3,6 @@ http://tiarkrompf.github.io/notes/?/smooth-tree-animation/aside13
 I want to have a list of conventions forming some guidelines,
 and a set of automated checks to verify those conventions are not broken
 
-No black magic, inheritance, implicit behavior (middleware, attributes, weak connections),
-monads, dups, dependencies, implicit dependencies/events/checks/triggers
-
-prove system correctness. Strong types and tests
-
 https://plantuml.com/ru/
 
 https://www.planttext.com/
